@@ -1,0 +1,31 @@
+# Build and packaging outputs
+/target/
+/dist/
+
+# Research tree: generated results, probe build trees, downloaded third-party probe sources and
+# copied customer DXF files stay local. The scripts, run logs and curated evidence are tracked.
+/research/*
+!/research/*.py
+!/research/*.ps1
+!/research/*.rs
+!/research/*.md
+!/research/*.log
+!/research/rust_8mm.json
+!/research/rust_extract.json
+!/research/debug_10019.json
+!/research/nesting-probe/
+!/research/lprobe/
+!/research/lprobe_out/
+!/research/comb24_proto/
+
+# Inside the nested nesting-probe crate, keep the scripts, reference data and report, but not its
+# generated results/logs, local cargo config or build tree.
+/research/nesting-probe/.cargo/
+/research/nesting-probe/logs/
+/research/nesting-probe/results/
+/research/nesting-probe/target/
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store

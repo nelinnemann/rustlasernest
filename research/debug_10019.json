@@ -1,0 +1,15 @@
+[
+  {
+    "file": "10019_Sideplade_v._Askeudløb_6mm_S235JR_8stk.dxf",
+    "ok": false,
+    "error": "10019_Sideplade_v._Askeudløb_6mm_S235JR_8stk.dxf: Cut geometry contains multiple separate outer contours; one DXF must contain one connected part.",
+    "width": null,
+    "height": null,
+    "net_area": null,
+    "holes": null,
+    "outer_vertices": null,
+    "has_nested_islands": null,
+    "primitives": null,
+    "ms": 17
+  }
+]

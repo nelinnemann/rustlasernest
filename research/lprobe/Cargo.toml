@@ -1,0 +1,17 @@
+[package]
+name = "lprobe"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone NestBolt 0.6.1 probe for the 8 mm S235JR L-flange layout question"
+
+[workspace]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+nestbolt-core = { path = "../../vendor/nestbolt/crates/core" }
+nestbolt-validator = { path = "../../vendor/nestbolt/crates/validator" }
+
+[profile.release]
+opt-level = 3
+debug = false

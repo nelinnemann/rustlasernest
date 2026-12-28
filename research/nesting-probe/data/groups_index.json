@@ -1,0 +1,1062 @@
+{
+ "dataset": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\2026-12-22",
+ "stock": {
+  "width": 1500.0,
+  "height": 3000.0
+ },
+ "margin_mm": 10.0,
+ "spacing_multiplier": 1.0,
+ "generated_by": "export_groups.py",
+ "groups": [
+  {
+   "group": "1mm_DX51D+Z275",
+   "material": "DX51D+Z275",
+   "thickness_mm": 1.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\1mm_DX51D+Z275.json",
+   "outline_count": 2,
+   "piece_count": 40,
+   "net_area_mm2": 1259960.644,
+   "envelope_area_mm2": 1272417.775,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 1,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 6,
+   "vertices_total": 567,
+   "max_vertices_one_part": 393,
+   "parts": [
+    {
+     "id": "10228_Strammebånd_f._Tryktank_1mm_DX51D+Z275_20stk.dxf",
+     "quantity": 20,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 695.12,
+     "height": 50.0,
+     "net_area_mm2": 34330.8094,
+     "holes": 2,
+     "vertices": 174
+    },
+    {
+     "id": "10251_Clamp_f._Tryktank_1mm_DX51D+Z275_20stk.dxf",
+     "quantity": 20,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 665.36,
+     "height": 93.42,
+     "net_area_mm2": 28667.2228,
+     "holes": 4,
+     "vertices": 393
+    }
+   ]
+  },
+  {
+   "group": "1mm_S235JR",
+   "material": "S235JR",
+   "thickness_mm": 1.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\1mm_S235JR.json",
+   "outline_count": 3,
+   "piece_count": 300,
+   "net_area_mm2": 42849229.68,
+   "envelope_area_mm2": 43320000.0,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 10,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 60,
+   "vertices_total": 3852,
+   "max_vertices_one_part": 1540,
+   "parts": [
+    {
+     "id": "10225_Bukket_Holdeplade_f._Beklædning_1mm_S235JR_100stk.dxf",
+     "quantity": 100,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1200.0,
+     "height": 122.0,
+     "net_area_mm2": 144517.2024,
+     "holes": 24,
+     "vertices": 1540
+    },
+    {
+     "id": "10226_Bukket_Holdeplade_f._Beklædning_Enkelt_1mm_S235JR_100stk.dxf",
+     "quantity": 100,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1200.0,
+     "height": 77.0,
+     "net_area_mm2": 91458.7272,
+     "holes": 12,
+     "vertices": 772
+    },
+    {
+     "id": "10258_Bukket_Holdeplade_f._Beklædning_Midt_1mm_S235JR_100stk.dxf",
+     "quantity": 100,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1200.0,
+     "height": 162.0,
+     "net_area_mm2": 192516.3672,
+     "holes": 24,
+     "vertices": 1540
+    }
+   ]
+  },
+  {
+   "group": "1.5mm_S235JR",
+   "material": "S235JR",
+   "thickness_mm": 1.5,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\1.5mm_S235JR.json",
+   "outline_count": 7,
+   "piece_count": 77,
+   "net_area_mm2": 9677335.119,
+   "envelope_area_mm2": 9697482.528,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 3,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 100,
+   "vertices_total": 11589,
+   "max_vertices_one_part": 2364,
+   "parts": [
+    {
+     "id": "10203_Bukket_Spændeplade_f._Børste_Lang_1.5mm_S235JR_45stk.dxf",
+     "quantity": 45,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1800.0,
+     "height": 33.0,
+     "net_area_mm2": 59153.7191,
+     "holes": 8,
+     "vertices": 324
+    },
+    {
+     "id": "PN-010342_Bukket_Side_1.5mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 722.0,
+     "height": 191.0,
+     "net_area_mm2": 131595.65795,
+     "holes": 10,
+     "vertices": 1621
+    },
+    {
+     "id": "PN-010342_Side_f._Hængsel_1.5mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 722.0,
+     "height": 191.0,
+     "net_area_mm2": 131029.2135,
+     "holes": 18,
+     "vertices": 2098
+    },
+    {
+     "id": "PN-010342_Top_og_Bund_1.5mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1218.5,
+     "height": 191.0,
+     "net_area_mm2": 226399.6388,
+     "holes": 12,
+     "vertices": 1668
+    },
+    {
+     "id": "PN-010343_Bukket_Bund_og_Top_1.5mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1218.5,
+     "height": 191.0,
+     "net_area_mm2": 226399.7478,
+     "holes": 12,
+     "vertices": 1644
+    },
+    {
+     "id": "PN-010343_Bukket_f._Hængsel_1.5mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1568.0,
+     "height": 191.0,
+     "net_area_mm2": 292532.4156,
+     "holes": 24,
+     "vertices": 2364
+    },
+    {
+     "id": "PN-010343_Bukket_Side_1.5mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1567.99,
+     "height": 191.0,
+     "net_area_mm2": 293098.3795,
+     "holes": 16,
+     "vertices": 1870
+    }
+   ]
+  },
+  {
+   "group": "2mm_S235JR",
+   "material": "S235JR",
+   "thickness_mm": 2.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\2mm_S235JR.json",
+   "outline_count": 5,
+   "piece_count": 64,
+   "net_area_mm2": 9315651.759,
+   "envelope_area_mm2": 9330151.322,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 3,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 31,
+   "vertices_total": 1295,
+   "max_vertices_one_part": 900,
+   "parts": [
+    {
+     "id": "10108_Plade_f._trådophæng_2000_2mm_S235JR_32stk.dxf",
+     "quantity": 32,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1623.0,
+     "height": 55.0,
+     "net_area_mm2": 88850.20545,
+     "holes": 27,
+     "vertices": 900
+    },
+    {
+     "id": "10113_Plade_v._Bolt_Askestrammer_2mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 92.0,
+     "height": 53.0,
+     "net_area_mm2": 4168.1654,
+     "holes": 0,
+     "vertices": 71
+    },
+    {
+     "id": "10114_Plade_v._Flange_Askestrammer_2mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 92.0,
+     "height": 16.0,
+     "net_area_mm2": 1470.25015,
+     "holes": 0,
+     "vertices": 20
+    },
+    {
+     "id": "10115_Bukket_Cover_f._Askestrammer_2mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 248.0,
+     "height": 244.0,
+     "net_area_mm2": 60147.0325,
+     "holes": 4,
+     "vertices": 292
+    },
+    {
+     "id": "PN-010334_Bukket_inderplade_f._indv._Låge_2mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1180.0,
+     "height": 633.2,
+     "net_area_mm2": 743270.2,
+     "holes": 0,
+     "vertices": 12
+    }
+   ]
+  },
+  {
+   "group": "3mm_S235JR",
+   "material": "S235JR",
+   "thickness_mm": 3.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\3mm_S235JR.json",
+   "outline_count": 8,
+   "piece_count": 144,
+   "net_area_mm2": 17968796.805,
+   "envelope_area_mm2": 18851809.774,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 4,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 97,
+   "vertices_total": 13358,
+   "max_vertices_one_part": 2584,
+   "parts": [
+    {
+     "id": "10185_Plade_f._Gennemføring_3mm_S235JR_64stk.dxf",
+     "quantity": 64,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 200.0,
+     "height": 200.0,
+     "net_area_mm2": 30138.23565,
+     "holes": 3,
+     "vertices": 454
+    },
+    {
+     "id": "10186_Dækplade_f._Styr_3mm_S235JR_64stk.dxf",
+     "quantity": 64,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 200.0,
+     "height": 200.0,
+     "net_area_mm2": 34139.78145,
+     "holes": 2,
+     "vertices": 324
+    },
+    {
+     "id": "PN-010334_Bukket_Indvendig_Låge_3mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1205.28,
+     "height": 664.28,
+     "net_area_mm2": 799235.9844,
+     "holes": 0,
+     "vertices": 2584
+    },
+    {
+     "id": "PN-010334_Udv._Midterplade_3mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1231.0,
+     "height": 1020.0,
+     "net_area_mm2": 1184432.6826,
+     "holes": 12,
+     "vertices": 1288
+    },
+    {
+     "id": "PN-010334_Udv._Sideplade_top_Chock_1_3mm_S235JR_1stk.dxf",
+     "quantity": 1,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1337.0,
+     "height": 582.0,
+     "net_area_mm2": 682607.9916,
+     "holes": 20,
+     "vertices": 2166
+    },
+    {
+     "id": "PN-010334_Udv._Sideplade_top_Chock_2_3mm_S235JR_1stk.dxf",
+     "quantity": 1,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1337.0,
+     "height": 582.0,
+     "net_area_mm2": 671349.6591,
+     "holes": 20,
+     "vertices": 2200
+    },
+    {
+     "id": "PN-010334_Udv._Sideplade_top_Gear_1_3mm_S235JR_1stk.dxf",
+     "quantity": 1,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1337.0,
+     "height": 582.0,
+     "net_area_mm2": 679084.3143,
+     "holes": 20,
+     "vertices": 2188
+    },
+    {
+     "id": "PN-010334_Udv._Sideplade_top_Gear_2_3mm_S235JR_1stk.dxf",
+     "quantity": 1,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1337.0,
+     "height": 582.0,
+     "net_area_mm2": 690343.13975,
+     "holes": 20,
+     "vertices": 2154
+    }
+   ]
+  },
+  {
+   "group": "4mm_S235JR",
+   "material": "S235JR",
+   "thickness_mm": 4.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\4mm_S235JR.json",
+   "outline_count": 30,
+   "piece_count": 417,
+   "net_area_mm2": 83127591.678,
+   "envelope_area_mm2": 84554014.725,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 19,
+   "island_outlines": [
+    "PN-010334_Sideplade_Top_Chock_4mm_S235JR_1stk.dxf"
+   ],
+   "part_in_part_outlines": 6,
+   "part_in_part_details": [
+    {
+     "id": "10088_Bukket_Topplade_v._Askeudløb_2000mm_4mm_S235JR_4stk.dxf",
+     "item": "10088",
+     "description": "Bukket Topplade v. Askeudløb 2000mm",
+     "quantity": 4,
+     "holes": 4,
+     "fit_guest_count": 2,
+     "fit_guests": [
+      "10179_Holdeplade_f._Isolatorrør_4mm_S235JR_128stk.dxf",
+      "10234_Rundel_t._Skudrør_4mm_S235JR_40stk.dxf"
+     ]
+    },
+    {
+     "id": "10179_Holdeplade_f._Isolatorrør_4mm_S235JR_128stk.dxf",
+     "item": "10179",
+     "description": "Holdeplade f. Isolatorrør",
+     "quantity": 128,
+     "holes": 5,
+     "fit_guest_count": 1,
+     "fit_guests": [
+      "10234_Rundel_t._Skudrør_4mm_S235JR_40stk.dxf"
+     ]
+    },
+    {
+     "id": "10288_Bukket_Plade_m._Lem_f._Aske_2000mm_4mm_S235JR_4stk.dxf",
+     "item": "10288",
+     "description": "Bukket Plade m. Lem f. Aske 2000mm",
+     "quantity": 4,
+     "holes": 4,
+     "fit_guest_count": 2,
+     "fit_guests": [
+      "10179_Holdeplade_f._Isolatorrør_4mm_S235JR_128stk.dxf",
+      "10234_Rundel_t._Skudrør_4mm_S235JR_40stk.dxf"
+     ]
+    },
+    {
+     "id": "PN-010334_Bukket_Midterplade_4mm_S235JR_2stk.dxf",
+     "item": "PN-010334",
+     "description": "Bukket Midterplade",
+     "quantity": 2,
+     "holes": 80,
+     "fit_guest_count": 1,
+     "fit_guests": [
+      "10234_Rundel_t._Skudrør_4mm_S235JR_40stk.dxf"
+     ]
+    },
+    {
+     "id": "PN-010334_Sideplade_Bund_f._5MW_4mm_S235JR_2stk.dxf",
+     "item": "PN-010334",
+     "description": "Sideplade Bund f. 5MW",
+     "quantity": 2,
+     "holes": 106,
+     "fit_guest_count": 1,
+     "fit_guests": [
+      "10234_Rundel_t._Skudrør_4mm_S235JR_40stk.dxf"
+     ]
+    },
+    {
+     "id": "PN-010334_Sideplade_Top_Gear_4mm_S235JR_1stk.dxf",
+     "item": "PN-010334",
+     "description": "Sideplade Top Gear",
+     "quantity": 1,
+     "holes": 98,
+     "fit_guest_count": 1,
+     "fit_guests": [
+      "10234_Rundel_t._Skudrør_4mm_S235JR_40stk.dxf"
+     ]
+    }
+   ],
+   "holes_total": 424,
+   "vertices_total": 21518,
+   "max_vertices_one_part": 5176,
+   "parts": [
+    {
+     "id": "10088_Bukket_Topplade_v._Askeudløb_2000mm_4mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": true,
+     "has_nested_islands": false,
+     "width": 2000.0,
+     "height": 540.0,
+     "net_area_mm2": 1015797.4794,
+     "holes": 4,
+     "vertices": 270
+    },
+    {
+     "id": "10122_Bukket_Bundplade_v,_Askeudløb_4mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2000.0,
+     "height": 132.0,
+     "net_area_mm2": 264000.0,
+     "holes": 0,
+     "vertices": 4
+    },
+    {
+     "id": "10179_Holdeplade_f._Isolatorrør_4mm_S235JR_128stk.dxf",
+     "quantity": 128,
+     "allow_part_in_part": true,
+     "has_nested_islands": false,
+     "width": 110.0,
+     "height": 110.0,
+     "net_area_mm2": 7800.8281,
+     "holes": 5,
+     "vertices": 452
+    },
+    {
+     "id": "10191_Bukket_holdeplade_f._Børste_Lang_4mm_S235JR_45stk.dxf",
+     "quantity": 45,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1800.0,
+     "height": 170.37,
+     "net_area_mm2": 306434.84565,
+     "holes": 16,
+     "vertices": 580
+    },
+    {
+     "id": "10219_Bukket_Google_Plade_4mm_S235JR_124stk.dxf",
+     "quantity": 124,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 424.56,
+     "height": 54.09,
+     "net_area_mm2": 21450.2104,
+     "holes": 0,
+     "vertices": 16
+    },
+    {
+     "id": "10234_Rundel_t._Skudrør_4mm_S235JR_40stk.dxf",
+     "quantity": 40,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 55.0,
+     "height": 55.0,
+     "net_area_mm2": 2280.5613,
+     "holes": 1,
+     "vertices": 192
+    },
+    {
+     "id": "10288_Bukket_Plade_m._Lem_f._Aske_2000mm_4mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": true,
+     "has_nested_islands": false,
+     "width": 1030.49,
+     "height": 2087.23,
+     "net_area_mm2": 1435797.2257,
+     "holes": 4,
+     "vertices": 270
+    },
+    {
+     "id": "PN-010334_Bukket_Centerplade_4mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 620.0,
+     "height": 131.99,
+     "net_area_mm2": 80859.2,
+     "holes": 2,
+     "vertices": 28
+    },
+    {
+     "id": "PN-010334_Bukket_Endeplade_Bund_4mm_S235JR_2stk.dxf",
+     "quantity": 2,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1792.0,
+     "height": 981.0,
+     "net_area_mm2": 1757794.1234,
+     "holes": 3,
+     "vertices": 148
+    },
+    {
+     "id": "PN-010334_Bukket_Endeplade_Top_4mm_S235JR_2stk.dxf",
+     "quantity": 2,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1792.0,
+     "height": 1309.27,
+     "net_area_mm2": 2346054.0311,
+     "holes": 3,
+     "vertices": 148
+    },
+    {
+     "id": "PN-010334_Bukket_Endeplade_v._Top_Kasse_4mm_S235JR_2stk.dxf",
+     "quantity": 2,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2000.0,
+     "height": 375.0,
+     "net_area_mm2": 737249.0927,
+     "holes": 0,
+     "vertices": 108
+    },
+    {
+     "id": "PN-010334_Bukket_Hjørnesøjle_Bund_v._Indløb_4mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2730.6,
+     "height": 289.98,
+     "net_area_mm2": 781775.4955,
+     "holes": 7,
+     "vertices": 54
+    },
+    {
+     "id": "PN-010334_Bukket_Hjørnesøjle_Top_4mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 530.23,
+     "height": 289.98,
+     "net_area_mm2": 153688.0554,
+     "holes": 1,
+     "vertices": 8
+    },
+    {
+     "id": "PN-010334_Bukket_Indløbsplade_v._Top_4mm_S235JR_2stk.dxf",
+     "quantity": 2,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1792.0,
+     "height": 439.0,
+     "net_area_mm2": 786088.0,
+     "holes": 0,
+     "vertices": 8
+    },
+    {
+     "id": "PN-010334_Bukket_Midterplade_4mm_S235JR_2stk.dxf",
+     "quantity": 2,
+     "allow_part_in_part": true,
+     "has_nested_islands": false,
+     "width": 2431.98,
+     "height": 1386.0,
+     "net_area_mm2": 3327357.3088,
+     "holes": 80,
+     "vertices": 2236
+    },
+    {
+     "id": "PN-010334_Bukket_mlm._plade_v._Låger_4mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 600.0,
+     "height": 43.99,
+     "net_area_mm2": 25318.0,
+     "holes": 0,
+     "vertices": 28
+    },
+    {
+     "id": "PN-010334_Bukket_Plade_f._Midt_mlm._Låger_4mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 649.0,
+     "height": 102.0,
+     "net_area_mm2": 64962.0,
+     "holes": 0,
+     "vertices": 16
+    },
+    {
+     "id": "PN-010334_Bukket_Plade_v._Midt_4mm_S235JR_2stk.dxf",
+     "quantity": 2,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1204.0,
+     "height": 100.0,
+     "net_area_mm2": 120400.0,
+     "holes": 0,
+     "vertices": 4
+    },
+    {
+     "id": "PN-010334_Bukket_Skråplade_f._Indløb_4mm_S235JR_2stk.dxf",
+     "quantity": 2,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2000.0,
+     "height": 798.51,
+     "net_area_mm2": 1547431.2,
+     "holes": 0,
+     "vertices": 12
+    },
+    {
+     "id": "PN-010334_Bukket_Tværplade_4mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2429.98,
+     "height": 102.01,
+     "net_area_mm2": 243123.22,
+     "holes": 0,
+     "vertices": 28
+    },
+    {
+     "id": "PN-010334_Sideplade_Bund_f._5MW_4mm_S235JR_2stk.dxf",
+     "quantity": 2,
+     "allow_part_in_part": true,
+     "has_nested_islands": false,
+     "width": 2760.0,
+     "height": 946.0,
+     "net_area_mm2": 2309667.0348,
+     "holes": 106,
+     "vertices": 5140
+    },
+    {
+     "id": "PN-010334_Sideplade_Bund_f._indløb_4mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2349.8,
+     "height": 634.0,
+     "net_area_mm2": 1125185.24,
+     "holes": 0,
+     "vertices": 10
+    },
+    {
+     "id": "PN-010334_Sideplade_Indløb_Top_4mm_S235JR_4stk.dxf",
+     "quantity": 4,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1057.38,
+     "height": 658.0,
+     "net_area_mm2": 657248.60095,
+     "holes": 0,
+     "vertices": 30
+    },
+    {
+     "id": "PN-010334_Sideplade_Top_Chock_4mm_S235JR_1stk.dxf",
+     "quantity": 1,
+     "allow_part_in_part": false,
+     "has_nested_islands": true,
+     "width": 2432.0,
+     "height": 706.0,
+     "net_area_mm2": 1645831.7052,
+     "holes": 94,
+     "vertices": 5160
+    },
+    {
+     "id": "PN-010334_Sideplade_Top_Gear_4mm_S235JR_1stk.dxf",
+     "quantity": 1,
+     "allow_part_in_part": true,
+     "has_nested_islands": false,
+     "width": 2432.0,
+     "height": 706.0,
+     "net_area_mm2": 1638106.962,
+     "holes": 98,
+     "vertices": 5176
+    },
+    {
+     "id": "PN-010334_Skråplade_f._Indløb_4mm_S235JR_2stk.dxf",
+     "quantity": 2,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 1790.0,
+     "height": 1310.96,
+     "net_area_mm2": 2346618.4,
+     "holes": 0,
+     "vertices": 4
+    },
+    {
+     "id": "PN-010334_Styr_f._Ledeplader_4mm_S235JR_3stk.dxf",
+     "quantity": 3,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2009.97,
+     "height": 70.0,
+     "net_area_mm2": 106409.69625,
+     "holes": 0,
+     "vertices": 1376
+    },
+    {
+     "id": "PN-010334_Støtteplade_Top_4mm_S235JR_3stk.dxf",
+     "quantity": 3,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2000.0,
+     "height": 350.0,
+     "net_area_mm2": 700000.0,
+     "holes": 0,
+     "vertices": 4
+    },
+    {
+     "id": "PN-010334_Toplåg_1_4mm_S235JR_1stk.dxf",
+     "quantity": 1,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2000.0,
+     "height": 951.8,
+     "net_area_mm2": 1903600.0,
+     "holes": 0,
+     "vertices": 4
+    },
+    {
+     "id": "PN-010334_Toplåg_2_4mm_S235JR_1stk.dxf",
+     "quantity": 1,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2000.0,
+     "height": 1479.8,
+     "net_area_mm2": 2959600.0,
+     "holes": 0,
+     "vertices": 4
+    }
+   ]
+  },
+  {
+   "group": "4mm_Steel",
+   "material": "Steel",
+   "thickness_mm": 4.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\4mm_Steel.json",
+   "outline_count": 1,
+   "piece_count": 16,
+   "net_area_mm2": 703462.142,
+   "envelope_area_mm2": 704910.822,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 1,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 1,
+   "vertices_total": 102,
+   "max_vertices_one_part": 102,
+   "parts": [
+    {
+     "id": "10030_Lemplade_f._Askeinspektion_4mm_Steel_16stk.dxf",
+     "quantity": 16,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 210.0,
+     "height": 210.0,
+     "net_area_mm2": 43966.3839,
+     "holes": 1,
+     "vertices": 102
+    }
+   ]
+  },
+  {
+   "group": "6mm_S235JR",
+   "material": "S235JR",
+   "thickness_mm": 6.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\6mm_S235JR.json",
+   "outline_count": 5,
+   "piece_count": 128,
+   "net_area_mm2": 1683221.591,
+   "envelope_area_mm2": 1759919.465,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 1,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 16,
+   "vertices_total": 872,
+   "max_vertices_one_part": 342,
+   "parts": [
+    {
+     "id": "10019_Sideplade_v._Askeudløb_6mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 290.0,
+     "height": 250.0,
+     "net_area_mm2": 67117.87275,
+     "holes": 6,
+     "vertices": 342
+    },
+    {
+     "id": "10112_Sideplade_f._Aske_Strammer_6mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 250.0,
+     "height": 250.0,
+     "net_area_mm2": 56927.8139,
+     "holes": 7,
+     "vertices": 254
+    },
+    {
+     "id": "10174_Bukket_plade_f._strammer_6mm_S235JR_64stk.dxf",
+     "quantity": 64,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 270.0,
+     "height": 42.0,
+     "net_area_mm2": 8617.3182,
+     "holes": 1,
+     "vertices": 78
+    },
+    {
+     "id": "10264_Forst._f._Moment_6mm_S235JR_24stk.dxf",
+     "quantity": 24,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 103.0,
+     "height": 44.0,
+     "net_area_mm2": 3996.27575,
+     "holes": 2,
+     "vertices": 174
+    },
+    {
+     "id": "10264_Trekant_f._Moment_6mm_S235JR_24stk.dxf",
+     "quantity": 24,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 64.0,
+     "height": 39.75,
+     "net_area_mm2": 1809.8798,
+     "holes": 0,
+     "vertices": 24
+    }
+   ]
+  },
+  {
+   "group": "8mm_S235JR",
+   "material": "S235JR",
+   "thickness_mm": 8.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\8mm_S235JR.json",
+   "outline_count": 6,
+   "piece_count": 92,
+   "net_area_mm2": 3987098.11,
+   "envelope_area_mm2": 4042082.661,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 1,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 62,
+   "vertices_total": 3406,
+   "max_vertices_one_part": 950,
+   "parts": [
+    {
+     "id": "10218_Moment_Arm_f._63_Gear_8mm_S235JR_24stk.dxf",
+     "quantity": 24,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 290.0,
+     "height": 108.0,
+     "net_area_mm2": 25254.36245,
+     "holes": 6,
+     "vertices": 417
+    },
+    {
+     "id": "10227_Svejsebeslag_f._Tryktank_8mm_S235JR_20stk.dxf",
+     "quantity": 20,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 65.47,
+     "height": 61.6,
+     "net_area_mm2": 2564.20055,
+     "holes": 0,
+     "vertices": 85
+    },
+    {
+     "id": "10284_L_Askeflange_v._Filter_Ø10_2000mm_8mm_S235JR_16stk.dxf",
+     "quantity": 16,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2068.0,
+     "height": 289.0,
+     "net_area_mm2": 70741.84205,
+     "holes": 14,
+     "vertices": 950
+    },
+    {
+     "id": "10285_L_Askeflange_v._Filter_M8_2000mm_8mm_S235JR_16stk.dxf",
+     "quantity": 16,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2068.0,
+     "height": 290.0,
+     "net_area_mm2": 69326.50135,
+     "holes": 14,
+     "vertices": 502
+    },
+    {
+     "id": "10286_L_Askeflange_Askeudløb_Ø10_2000mm_8mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2068.0,
+     "height": 189.0,
+     "net_area_mm2": 67742.0573,
+     "holes": 14,
+     "vertices": 950
+    },
+    {
+     "id": "10287_L_Askeflange_Askeudløb_M8_2000mm_8mm_S235JR_8stk.dxf",
+     "quantity": 8,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 2068.0,
+     "height": 189.0,
+     "net_area_mm2": 68334.93095,
+     "holes": 14,
+     "vertices": 502
+    }
+   ]
+  },
+  {
+   "group": "10mm_S235JR",
+   "material": "S235JR",
+   "thickness_mm": 10.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\10mm_S235JR.json",
+   "outline_count": 1,
+   "piece_count": 24,
+   "net_area_mm2": 82872.436,
+   "envelope_area_mm2": 89374.261,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 1,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 1,
+   "vertices_total": 103,
+   "max_vertices_one_part": 103,
+   "parts": [
+    {
+     "id": "10217_Moment_beslag_f._Filter_10mm_S235JR_24stk.dxf",
+     "quantity": 24,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 70.0,
+     "height": 65.0,
+     "net_area_mm2": 3453.01815,
+     "holes": 1,
+     "vertices": 103
+    }
+   ]
+  },
+  {
+   "group": "12mm_S235JR",
+   "material": "S235JR",
+   "thickness_mm": 12.0,
+   "path": "C:\\Users\\NielsLinnemann\\Documents\\Laser\\LaserNest-rs\\research\\nesting-probe\\data\\12mm_S235JR.json",
+   "outline_count": 1,
+   "piece_count": 24,
+   "net_area_mm2": 464638.441,
+   "envelope_area_mm2": 468327.944,
+   "sheet_area_mm2": 4500000.0,
+   "area_lower_bound_sheets": 1,
+   "island_outlines": [],
+   "part_in_part_outlines": 0,
+   "part_in_part_details": [],
+   "holes_total": 1,
+   "vertices_total": 132,
+   "max_vertices_one_part": 132,
+   "parts": [
+    {
+     "id": "10103_Fodplade_100x100_ben_12mm_S235JR_24stk.dxf",
+     "quantity": 24,
+     "allow_part_in_part": false,
+     "has_nested_islands": false,
+     "width": 140.0,
+     "height": 140.0,
+     "net_area_mm2": 19359.93505,
+     "holes": 1,
+     "vertices": 132
+    }
+   ]
+  }
+ ]
+}
